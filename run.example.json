@@ -1,0 +1,14 @@
+{
+  "train_env": "sct-train",
+  "ca_env": "sct-ca",
+  "patches": "data/patches.npy",
+  "splits": "data/samples_and_splits.npz",
+  "weights": null,
+  "features": "data/features.tif",
+  "groups": "data/prediction_groups.npz",
+  "initial": "data/initial.tif",
+  "reference": "data/observed.tif",
+  "goal": [4500, 1800, 100, 200, 1400, 100, 1900],
+  "seed": 42,
+  "output": "runs/example"
+}

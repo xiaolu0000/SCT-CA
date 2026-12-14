@@ -1,0 +1,11 @@
+# Local inputs, run settings and outputs
+/data/
+/runs/
+/run.json
+*.tif
+*.tiff
+*.h5
+*.npy
+*.npz
+__pycache__/
+*.py[cod]
